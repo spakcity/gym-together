@@ -250,7 +250,7 @@ gym-together/
 **Requirements:** Node.js **24 or newer** (it uses the built-in `node:sqlite`). Nothing else is needed for manual logging. Everything installs inside the project folder.
 
 ```bash
-git clone https://github.com/spak2005/gym-together.git
+git clone https://github.com/spakcity/gym-together.git
 cd gym-together
 npm ci
 npm start
